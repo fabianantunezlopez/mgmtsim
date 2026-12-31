@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask question 9, whether the user can check spoken Spanish for mistakes. If not, plan for a fluent reviewer before anything Spanish goes to a brand. Three research agents were restarted on 2026-12-31 with the user's go-ahead (see "Research team"). If a report in `research/` is missing or still marked Draft, ask before restarting it. Then use the reports for questions 6 and 7 and her deeper character. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
+**Next step:** ask which character direction the user prefers from `research/character.md`. Suggested answer: The Dot. Then the rest of that report's questions, including her name, one at a time. Question 9 (can the user check spoken Spanish?) was asked and is still unanswered. Format and opportunity research is still running. If either report in `research/` is missing or marked Draft in a later session, ask before restarting it. The user dropped the extra inspiration videos, so don't ask for them.
 
 **How we work**
 - One interview question at a time.
@@ -51,7 +51,7 @@ Last updated: 2026-12-31
 
 ## Research team
 
-Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: restarted and in progress; reports not checked yet.**
+Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: the character report is finished and nothing in it is decided yet; its sources were read only as search summaries. The other two are in progress.**
 
 | Role | Question | Report |
 |---|---|---|
