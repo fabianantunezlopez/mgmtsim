@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** the user has been asked whether to combine Aitana-style realism with The Dot as her signature (see "Influencer inspiration" and `research/character.md`). Suggested answer: yes. Then, one at a time: question 6 (approve filming the real product and generating only her), question 10, and the character report's remaining questions, including her name. After that, start a fresh session to design her look.
+**Next step:** ask for her name. She needs a believable first and last name, like Miquela Sousa or Aitana López; nothing jokey or obviously AI. Offered: Alina Serra (suggested), Talia Moreno, Amaya Solano, Nadia Solís, Mireya Soler. One web search each found no known creator with the exact name; handles and trademarks are unchecked. Then, one at a time: question 6 (approve filming the real product and generating only her), question 10, and the character report's remaining questions. After that, start a fresh session to design her look.
 
 **How we work**
 - One interview question at a time.
@@ -26,6 +26,9 @@ Last updated: 2026-12-31
 - **Her look: everyday polish.** Long dark waves, warm medium skin, light hazel eyes, white tee, jeans, small gold hoops. The big, open smile is suggested, not confirmed.
 - **Her memorable detail: one beauty mark on her left cheek**, in the classic Marilyn Monroe spot. Borrow only the mark, not the likeness. Check its side, size and position in every shot, and never mirror the footage.
 - **Her personality: warm and playful.** The friend who shows you a good find: smiles easily, teases a little, gets to the point fast.
+- **Her style: realistic and consistent,** in the spirit of Aitana López, without copying her likeness.
+- **Her signature: she spots the one tiny detail everyone missed** and marks it with a small dot that echoes her beauty mark. The dot is added in editing. "The Dot" in `research/character.md` is only that idea's working title, **never her name**.
+- **A natural name doesn't change the labels.** Every video and pitch still says she is AI.
 - **Her voice: relaxed and slightly low.** Like a voice note to a friend: short sentences, small pauses, a smile you can hear.
 - **Languages: English and Spanish, with English as the priority.** Finish and approve the English version before making the Spanish one. Suggested, not confirmed: neutral Latin American Spanish, and one of the three samples made in both languages to stay within $50.
 - **She never says:** that she has owned or used a product ("I've used this for weeks", "I love mine"); any result or feature the brand hasn't confirmed; "game changer" or "run, don't walk"; anything that denies or dodges being AI.
