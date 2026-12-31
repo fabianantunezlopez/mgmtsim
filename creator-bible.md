@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** the user has been asked which character direction they prefer from `research/character.md` and hasn't answered yet. Suggested answer: The Dot. Then question 10, then the rest of the character report's questions, including her name. Question 9 is also unanswered. Format research is still running. If `research/formats.md` is missing or marked Draft in a later session, ask before restarting it. The user dropped the extra inspiration videos, so don't ask for them.
+**Next step:** the user has been asked whether to combine Aitana-style realism with The Dot as her signature (see "Influencer inspiration" and `research/character.md`). Suggested answer: yes. Then question 10, then the rest of the character report's questions, including her name. Format research is still running. If `research/formats.md` is missing or marked Draft in a later session, ask before restarting it.
 
 **How we work**
 - One interview question at a time.
@@ -45,7 +45,7 @@ Last updated: 2026-12-31
 | 6 | Which video formats, by product type? | On hold for research. The user expects formats to vary by product |
 | 7 | Which brands get pitched first? | Research done, not decided. Suggested: Upwork jobs that ask for AI UGC first, then LoveHandle, CLCKR and Hashtag Móvil |
 | 8 | Which language first? | English is the priority, then Spanish |
-| 9 | Can the user check the Spanish? | |
+| 9 | Can the user check the Spanish? | Yes, the user reviews all Spanish |
 | 10 | Is the user willing to use their own name, photo and ID on a freelance account? The influencer would appear only in the portfolio | |
 
 "Faceless" came from the first plan. Modelling clothes needs a visible body, so this now reads as "you stay off camera". To confirm in question 4.
@@ -127,6 +127,18 @@ Studied 2026-12-31: full transcripts and sampled frames for the videos, every sl
 | [cindiezhu](https://www.tiktok.com/@cindiezhu/video/7695316945779854613) | Five references, not one. Draft at low resolution, upscale only the winners. Prompt for flaws such as pores and focus shifts | Cheap drafts first, and natural imperfection | Promotes a paid tool, Arcads. Realism makes the AI label matter more |
 | [kevinqvd](https://www.tiktok.com/@kevinqvd/video/7696280197435264286) | Swap your character into other people's viral videos, then join pay-per-view campaigns | An odd, memorable character stands out | **Don't copy the method:** it reuses other people's videos. It also promotes the tool whose campaign it recommends |
 | [meetclaras](https://www.tiktok.com/@meetclaras/photo/7695488073550892321) | Why "Jean Phil" spread: still face, one unforgettable detail, real places, about 11 seconds, shared world | One detail people can't unsee, and short loops | An ad for a summary tool, whose author says they didn't watch the videos. It reports most copycat accounts earn almost nothing |
+
+## Influencer inspiration
+
+Sent by the user on 2026-12-31. **None of the five links could be studied directly:** Instagram asks for a login, and YouTube gave only titles. The notes on the two influencers come from other sources.
+
+| Link | What we know | Principle to borrow | Be careful |
+|---|---|---|---|
+| [lilmiquela](https://www.instagram.com/lilmiquela/?hl=en) | Virtual singer and influencer since 2016, openly called a robot, with an ongoing story. Worked with Prada and Calvin Klein ([Wikipedia](https://en.wikipedia.org/wiki/Miquela)) | A point of view and a story make her more than a face | Her invented trauma caused a backlash. Built by a funded company, not a $50 budget |
+| [fit_aitana](https://www.instagram.com/fit_aitana/?hl=en) | Realistic AI model from a Spanish agency that plans her activities weekly. Reported income varies widely ([Fortune](https://fortune.com/europe/2023/11/23/spanish-influencer-agency-earned-11000-ai-model-posers/), search summary) | Realistic, consistent and planned like a job | Reported to be on Fanvue, a subscription site. Not our route |
+| [Digital Income Project, video 1](https://www.youtube.com/watch?v=qdmeVr6hp8c) | Title: "I Created an AI influencer that broke the internet (full tutorial)" | Not watched | Creator's own claim |
+| [Digital Income Project, video 2](https://www.youtube.com/watch?v=DT1JVpwV9Is) | Title: "My AI influencer got 92 Million views last month" | Not watched | Creator's own claim |
+| [Zubair Trabzada](https://www.youtube.com/watch?v=bt081ouSB_0) | Title: "How to Create AI Influencers That Make Money (Full Guide)" | Not watched | Creator's own claim |
 
 ## Look references
 

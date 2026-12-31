@@ -8,6 +8,7 @@ One AI influencer who stars in UGC-style product videos that brands pay for. A s
 
 - Interview the user one question at a time, in the order of the "Open" table. Give a recommendation with each question.
 - After each answer, update `creator-bible.md`, then commit and push.
+- Start each new task in a fresh session, at the user's request. First save everything to `creator-bible.md`, including "Next step", then commit and push.
 - Keep suggestions small, low-cost and focused on the first paid job. Prefer open-source tools where they run well on a Mac.
 - Inspiration links: study them, ask what the user likes, and borrow the principle. Never copy a character or content.
 - Repositories: explain what each does, whether it helps, and its license. Don't run or install anything until the user says so.
