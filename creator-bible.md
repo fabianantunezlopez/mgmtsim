@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask question 2c, weekly hours. Suggested answer: about 5 hours a week. Then 3, and on down the table.
+**Next step:** ask question 3, which product category first. Suggested answer: devices and accessories. Then 4, and on down the table.
 
 **How we work**
 - One interview question at a time.
@@ -20,6 +20,7 @@ Last updated: 2026-12-31
 - Open-source tools are preferred where possible.
 - **Computer: Mac** (model and memory not known yet). Plan: an online tool generates the influencer, and free tools on the Mac do the editing.
 - **Budget: up to $50 in total** before the first paid job. Each purchase still needs a go-ahead.
+- **Time: about 5 hours a week.**
 
 ## Open
 
@@ -28,7 +29,7 @@ Last updated: 2026-12-31
 | 1 | Which income route first: brands pay per video, or commission on sales? | Brands pay per video |
 | 2a | What computer? Decides free local tools or paid online ones | Mac |
 | 2b | Most to spend in total before the first paid job? | Up to $50 |
-| 2c | Weekly hours? | |
+| 2c | Weekly hours? | About 5 |
 | 3 | Which product category first? | |
 | 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | |
 | 5 | How do they sound, and what would they never say? | |
