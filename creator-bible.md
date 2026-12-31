@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask which character direction the user prefers from `research/character.md`. Suggested answer: The Dot. Then the rest of that report's questions, including her name, one at a time. Question 9 (can the user check spoken Spanish?) was asked and is still unanswered. Format and opportunity research is still running. If either report in `research/` is missing or marked Draft in a later session, ask before restarting it. The user dropped the extra inspiration videos, so don't ask for them.
+**Next step:** the user has been asked which character direction they prefer from `research/character.md` and hasn't answered yet. Suggested answer: The Dot. Then question 10, then the rest of the character report's questions, including her name. Question 9 is also unanswered. Format research is still running. If `research/formats.md` is missing or marked Draft in a later session, ask before restarting it. The user dropped the extra inspiration videos, so don't ask for them.
 
 **How we work**
 - One interview question at a time.
@@ -43,15 +43,16 @@ Last updated: 2026-12-31
 | 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
 | 5 | How do they sound, and what would they never say? | Relaxed and slightly low. Never-say list above |
 | 6 | Which video formats, by product type? | On hold for research. The user expects formats to vary by product |
-| 7 | Which brands get pitched first? | On hold for research |
+| 7 | Which brands get pitched first? | Research done, not decided. Suggested: Upwork jobs that ask for AI UGC first, then LoveHandle, CLCKR and Hashtag Móvil |
 | 8 | Which language first? | English is the priority, then Spanish |
 | 9 | Can the user check the Spanish? | |
+| 10 | Is the user willing to use their own name, photo and ID on a freelance account? The influencer would appear only in the portfolio | |
 
 "Faceless" came from the first plan. Modelling clothes needs a visible body, so this now reads as "you stay off camera". To confirm in question 4.
 
 ## Research team
 
-Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: the character report is finished and nothing in it is decided yet; its sources were read only as search summaries. The other two are in progress.**
+Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: the character and opportunity reports are finished; nothing in them is decided yet, and their sources were read only as search extracts. Format research is in progress.**
 
 | Role | Question | Report |
 |---|---|---|
@@ -68,6 +69,11 @@ Possible later roles, only when needed: visual producer, script writer, and a ch
 | **Brands pay per video** (chosen) | Rough guide: $50 to $150 per beginner video, from vendor blogs quoting advertised rates | Sample videos and pitching. No followers | Finding the first client |
 | TikTok Shop commission | A share of each sale | 1,000+ followers, 18+, US-based, identity check | Policy limits on AI content |
 | Pay-per-view campaigns | Per thousand views | Views, and campaign approval | Unpredictable |
+
+**Reality check, 2026-12-31** (from `research/opportunities.md`):
+- Upwork budgets for AI UGC had a median of $50, by one vendor's count. Fiverr gigs start at $10 to $20, so the $50 to $150 above may be too hopeful at first.
+- Billo, JoinBrands, Insense and Social Cat ban AI creators, according to search extracts of their rules.
+- Brands can make their own AI videos cheaply. The thing to sell is a finished, accurate, labelled ad with several openings, not the character alone.
 
 ## Costs to expect
 
