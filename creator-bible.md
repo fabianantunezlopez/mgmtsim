@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask question 4, who the influencer is. Two directions to offer: (A, suggested) a tidy, dry-humoured woman of about 32 with bold yellow glasses; (B) a curious, hard-to-impress man of about 65 with a bright red beanie. Also confirm that the user stays off camera. Then 5, and on down the table.
+**Next step:** continue question 4, who the influencer is, as a deeper interview, one question at a time. First study Pinterest references for the brief below, and ask for the inspiration video links the user mentioned (none have arrived yet). Then 5, and on down the table.
 
 **How we work**
 - One interview question at a time.
@@ -22,6 +22,8 @@ Last updated: 2026-12-31
 - **Budget: up to $50 in total** before the first paid job. Each purchase still needs a go-ahead.
 - **Time: about 5 hours a week.**
 - **First product category: devices and accessories.** Clothes can come second.
+- **The influencer is a woman.** User's brief: conventionally attractive, ethnically ambiguous, effortless, able to wear any style, and able to sell a phone just by holding it and smiling. Still open: age (clearly adult), exact features, personality, memorable detail.
+- **References are for direction only.** Borrow traits such as lighting, styling and expression from many images. Never use one real person's face as the source or aim for a lookalike.
 
 ## Open
 
