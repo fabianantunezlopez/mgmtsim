@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask whether to restart the three research agents (see "Research team"). They were stopped on 2026-12-31 before writing any report, and must not be restarted without the user's go-ahead. Their reports feed questions 6 and 7 and her deeper character. Then ask question 9. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
+**Next step:** ask question 9, whether the user can check spoken Spanish for mistakes. If not, plan for a fluent reviewer before anything Spanish goes to a brand. Three research agents were restarted on 2026-12-31 with the user's go-ahead (see "Research team"). If a report in `research/` is missing or still marked Draft, ask before restarting it. Then use the reports for questions 6 and 7 and her deeper character. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
 
 **How we work**
 - One interview question at a time.
@@ -51,7 +51,7 @@ Last updated: 2026-12-31
 
 ## Research team
 
-Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: all three were stopped before writing a report.**
+Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: restarted and in progress; reports not checked yet.**
 
 | Role | Question | Report |
 |---|---|---|
