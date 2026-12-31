@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** in question 4, ask which look the user prefers (see "Look references"). Suggested answer: look 1 with a big, open smile. Then ask age, memorable detail and personality, one at a time. Also ask for the inspiration video links the user mentioned (none have arrived yet). Then 5, and on down the table.
+**Next step:** in question 4, ask for the one memorable detail. Suggested answer: glossy cobalt blue nails, because her hands are in every product shot. Alternatives: a small gap in her front teeth, or a beauty mark on one cheek. Working age is 28 unless the user objects. Then personality. Also ask for the inspiration video links the user mentioned (none have arrived yet). Then 5, and on down the table.
 
 **How we work**
 - One interview question at a time.
@@ -22,7 +22,8 @@ Last updated: 2026-12-31
 - **Budget: up to $50 in total** before the first paid job. Each purchase still needs a go-ahead.
 - **Time: about 5 hours a week.**
 - **First product category: devices and accessories.** Clothes can come second.
-- **The influencer is a woman.** User's brief: conventionally attractive, ethnically ambiguous, effortless, able to wear any style, and able to sell a phone just by holding it and smiling. Still open: age (clearly adult), exact features, personality, memorable detail.
+- **The influencer is a woman.** User's brief: conventionally attractive, ethnically ambiguous, effortless, able to wear any style, and able to sell a phone just by holding it and smiling. Still open: age (clearly adult), memorable detail, personality.
+- **Her look: everyday polish.** Long dark waves, warm medium skin, dark brown eyes, white tee, jeans, small gold hoops. The big, open smile is suggested, not confirmed.
 - **References are for direction only.** Borrow traits such as lighting, styling and expression from many images. Never use one real person's face as the source or aim for a lookalike.
 
 ## Open
@@ -113,7 +114,7 @@ Viewed on Pinterest on 2026-12-31: the first screen of four pages. Pinterest sea
 | [Someone taking a selfie](https://www.pinterest.com/ideas/someone-taking-a-selfie/938846288566/) | Big, open smiles while holding a phone |
 | [Ethnically Ambiguous](https://www.pinterest.com/suecarony/ethnically-ambiguous/) | Not useful: mostly traditional dress, costume and film stills |
 
-Three invented looks to choose from, all with warm medium skin and dark brown eyes:
+Three invented looks were offered, and the user chose look 1. All have warm medium skin and dark brown eyes:
 
 1. **Everyday polish:** long dark waves, white tee, jeans, small gold hoops.
 2. **Big curls:** full dark curls, colourful knitwear, playful.
