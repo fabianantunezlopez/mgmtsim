@@ -4,6 +4,8 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
+**Next step:** ask question 2b, the most the user would spend in total before the first paid job. Suggested answer: up to $50, since three samples should cost about $40 plus images and voice. Then 2c, and on down the table.
+
 **How we work**
 - One interview question at a time.
 - Inspiration: borrow the principle, never the character or the content.
