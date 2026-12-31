@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** the user has been asked whether to combine Aitana-style realism with The Dot as her signature (see "Influencer inspiration" and `research/character.md`). Suggested answer: yes. Then question 10, then the rest of the character report's questions, including her name. Format research is still running. If `research/formats.md` is missing or marked Draft in a later session, ask before restarting it.
+**Next step:** the user has been asked whether to combine Aitana-style realism with The Dot as her signature (see "Influencer inspiration" and `research/character.md`). Suggested answer: yes. Then, one at a time: question 6 (approve filming the real product and generating only her), question 10, and the character report's remaining questions, including her name. After that, start a fresh session to design her look.
 
 **How we work**
 - One interview question at a time.
@@ -42,7 +42,7 @@ Last updated: 2026-12-31
 | 3 | Which product category first? | Devices and accessories |
 | 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
 | 5 | How do they sound, and what would they never say? | Relaxed and slightly low. Never-say list above |
-| 6 | Which video formats, by product type? | On hold for research. The user expects formats to vary by product |
+| 6 | Which video formats, by product type? | Research done, not decided. Suggested: film the real product and generate only her. Samples: quiet demo of a desk item first, then problem and demo for a phone stand, then old way vs new way for a charger |
 | 7 | Which brands get pitched first? | Research done, not decided. Suggested: Upwork jobs that ask for AI UGC first, then LoveHandle, CLCKR and Hashtag Móvil |
 | 8 | Which language first? | English is the priority, then Spanish |
 | 9 | Can the user check the Spanish? | Yes, the user reviews all Spanish |
@@ -52,7 +52,7 @@ Last updated: 2026-12-31
 
 ## Research team
 
-Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: the character and opportunity reports are finished; nothing in them is decided yet, and their sources were read only as search extracts. Format research is in progress.**
+Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: all three reports are finished. Nothing in them is decided yet, and most sources were read only as search summaries.**
 
 | Role | Question | Report |
 |---|---|---|
@@ -87,6 +87,8 @@ From search summaries on 2026-12-31. Check the live pricing page before paying.
 | Higgsfield Free | $0 | No commercial use, so not for client work |
 
 **Estimate for three samples:** 20 seconds each, five attempts per finished second, is 300 seconds. At $0.126 a second that is about $38, plus images and voice.
+
+**If only her shots are generated:** the three suggested samples need about 20 finished seconds of her in total. At the same five attempts, that is 100 seconds, or about $13, plus images and voice. The user would film the products on a phone.
 
 ## Product categories
 
