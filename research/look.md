@@ -4,6 +4,8 @@
 
 ## 1. Image tool
 
+**Now the fallback:** the user has since chosen to try open-source tools on their Mac first (see `local-setup.md`). The character sheet and prompts below still apply; the wording may need adjusting for another model.
+
 **Approved: Nano Banana 3, used in the browser through Google AI Studio.** The smallest usual top-up is $5, and it should cover the whole look.
 
 **How this was checked:** the network settings of this session blocked every official page tried (Google, fal, Black Forest Labs, Higgsfield). So **every fact below was read only through search summaries**. "Official" means the summary came from the company's own site; "third party" means it didn't. Check the live page before paying.

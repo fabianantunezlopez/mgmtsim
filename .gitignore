@@ -1,0 +1,4 @@
+# Generated media stays off this public repository
+outputs/
+.DS_Store
+.env
