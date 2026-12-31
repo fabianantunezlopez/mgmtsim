@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask question 6: will the user film the real products on a phone while only Alina is generated? Suggested answer: yes, following the three samples in `research/formats.md`. Then, one at a time: question 10 and the character report's remaining questions. After that, start a fresh session to design her look.
+**Next step:** ask question 10, whether the user will put their own name, photo and ID on an Upwork account, with Alina only in the portfolio. Suggested answer: yes. If no, start with direct pitches. Then the character report's remaining questions, one at a time. After that, start a fresh session to design her look.
 
 **How we work**
 - One interview question at a time.
@@ -32,6 +32,12 @@ Last updated: 2026-12-31
 - **A natural name doesn't change the labels.** Every video and pitch still says she is AI.
 - **Her voice: relaxed and slightly low.** Like a voice note to a friend: short sentences, small pauses, a smile you can hear.
 - **Languages: English and Spanish, with English as the priority.** Finish and approve the English version before making the Spanish one. Suggested, not confirmed: neutral Latin American Spanish, and one of the three samples made in both languages to stay within $50.
+- **Production: everything is generated, product included.** The user chose this over filming real products. To keep it honest and affordable:
+  - Start each product shot from real photos of that product, used with permission.
+  - Compare every shot with the photos: shape, colour, ports, buttons, logo. Reject any mismatch.
+  - Show only functions the brand has confirmed. No generated drop tests, before-and-afters or other "proof".
+  - Make one sample first and record its real cost before making the other two.
+  - Not for TikTok Shop listings, whose rules say AI must not fabricate the product display (read through a search summary).
 - **She never says:** that she has owned or used a product ("I've used this for weeks", "I love mine"); any result or feature the brand hasn't confirmed; "game changer" or "run, don't walk"; anything that denies or dodges being AI.
 - **References are for direction only.** Borrow traits such as lighting, styling and expression from many images. Never use one real person's face as the source or aim for a lookalike.
 
@@ -46,7 +52,7 @@ Last updated: 2026-12-31
 | 3 | Which product category first? | Devices and accessories |
 | 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Alina Serra. Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
 | 5 | How do they sound, and what would they never say? | Relaxed and slightly low. Never-say list above |
-| 6 | Which video formats, by product type? | Research done, not decided. Suggested: film the real product and generate only her. Samples: quiet demo of a desk item first, then problem and demo for a phone stand, then old way vs new way for a charger |
+| 6 | Which video formats, by product type? | **Generate everything, product included.** Formats vary by product. Suggested sample order: quiet desk-item demo, phone stand, charger |
 | 7 | Which brands get pitched first? | Research done, not decided. Suggested: Upwork jobs that ask for AI UGC first, then LoveHandle, CLCKR and Hashtag Móvil |
 | 8 | Which language first? | English is the priority, then Spanish |
 | 9 | Can the user check the Spanish? | Yes, the user reviews all Spanish |
@@ -92,7 +98,7 @@ From search summaries on 2026-12-31. Check the live pricing page before paying.
 
 **Estimate for three samples:** 20 seconds each, five attempts per finished second, is 300 seconds. At $0.126 a second that is about $38, plus images and voice.
 
-**If only her shots are generated:** the three suggested samples need about 20 finished seconds of her in total. At the same five attempts, that is 100 seconds, or about $13, plus images and voice. The user would film the products on a phone.
+**Not chosen, kept as a fallback. If only her shots are generated:** the three suggested samples need about 20 finished seconds of her in total. At the same five attempts, that is 100 seconds, or about $13, plus images and voice. The user would film the products on a phone.
 
 ## Product categories
 
