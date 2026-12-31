@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** in question 4, ask for her personality. Suggested answer: warm and playful, the friend who shows you a good find. Alternative: calm and dry-humoured. Then 5, and on down the table. The user dropped the extra inspiration videos, so don't ask for them.
+**Next step:** ask question 5, how she sounds. Suggested answer: a relaxed, slightly low voice, like a voice note to a friend. Alternative: bright and fast. Propose the never-say list with it: "I've used this", "I love mine", "game changer", "run, don't walk", invented results, or denying she is AI. Then 6, and on down the table. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
 
 **How we work**
 - One interview question at a time.
@@ -22,9 +22,10 @@ Last updated: 2026-12-31
 - **Budget: up to $50 in total** before the first paid job. Each purchase still needs a go-ahead.
 - **Time: about 5 hours a week.**
 - **First product category: devices and accessories.** Clothes can come second.
-- **The influencer is a woman.** User's brief: conventionally attractive, ethnically ambiguous, effortless, able to wear any style, and able to sell a phone just by holding it and smiling. Working age is 28 (assumed; the user hasn't objected). Still open: personality.
+- **The influencer is a woman.** User's brief: conventionally attractive, ethnically ambiguous, effortless, able to wear any style, and able to sell a phone just by holding it and smiling. Working age is 28 (assumed; the user hasn't objected).
 - **Her look: everyday polish.** Long dark waves, warm medium skin, light hazel eyes, white tee, jeans, small gold hoops. The big, open smile is suggested, not confirmed.
 - **Her memorable detail: one beauty mark on her left cheek**, in the classic Marilyn Monroe spot. Borrow only the mark, not the likeness. Check its side, size and position in every shot, and never mirror the footage.
+- **Her personality: warm and playful.** The friend who shows you a good find: smiles easily, teases a little, gets to the point fast.
 - **References are for direction only.** Borrow traits such as lighting, styling and expression from many images. Never use one real person's face as the source or aim for a lookalike.
 
 ## Open
@@ -36,7 +37,7 @@ Last updated: 2026-12-31
 | 2b | Most to spend in total before the first paid job? | Up to $50 |
 | 2c | Weekly hours? | About 5 |
 | 3 | Which product category first? | Devices and accessories |
-| 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | |
+| 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
 | 5 | How do they sound, and what would they never say? | |
 | 6 | What is the repeatable video format? | |
 | 7 | Which brands get pitched first? | |
