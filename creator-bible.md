@@ -12,6 +12,7 @@ Last updated: 2026-12-31
 ## Decided
 
 - One AI influencer, not several.
+- **Income route: brands pay per video.** No followers needed. TikTok Shop commission can come later.
 - The purpose is income. The talent-management career goal is parked.
 - Products of interest: clothes, hygiene products, devices.
 - Open-source tools are preferred where possible.
@@ -20,8 +21,10 @@ Last updated: 2026-12-31
 
 | # | Question | Answer |
 |---|---|---|
-| 1 | Which income route first: brands pay per video, or commission on sales? | |
-| 2 | Monthly budget, weekly hours, and what computer? | |
+| 1 | Which income route first: brands pay per video, or commission on sales? | Brands pay per video |
+| 2a | What computer? Decides free local tools or paid online ones | |
+| 2b | Monthly budget before the first paid job? | |
+| 2c | Weekly hours? | |
 | 3 | Which product category first? | |
 | 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | |
 | 5 | How do they sound, and what would they never say? | |
@@ -34,7 +37,7 @@ Last updated: 2026-12-31
 
 | Route | How it pays | Needs | Main risk |
 |---|---|---|---|
-| **Brands pay per video** (suggested first) | Rough guide: $50 to $150 per beginner video, from vendor blogs quoting advertised rates | Sample videos and pitching. No followers | Finding the first client |
+| **Brands pay per video** (chosen) | Rough guide: $50 to $150 per beginner video, from vendor blogs quoting advertised rates | Sample videos and pitching. No followers | Finding the first client |
 | TikTok Shop commission | A share of each sale | 1,000+ followers, 18+, US-based, identity check | Policy limits on AI content |
 | Pay-per-view campaigns | Per thousand views | Views, and campaign approval | Unpredictable |
 
