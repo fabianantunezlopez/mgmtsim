@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** design Alina's look (interview finished 2026-12-31). First compare two or three image tools that can keep one face consistent: current price, commercial-use terms, and fit with a Mac and the $50 total. Recommend one and ask for a go-ahead before any sign-up, install, spending or image generation. Meanwhile, draft her written character sheet and the first image prompts from "Decided". Then make one reference sheet, get the user's approval, and only then start sample 1.
+**Next step:** get the user's answer on the image tool, then make Alina's reference sheet. The tool comparison, character sheet and first prompts are drafted in `research/look.md`. Recommended, **not yet approved**: Nano Banana 3 through Google AI Studio, with a $5 prepaid top-up (check the live price, minimum and tax first). Also ask the user to confirm the traits marked "Suggested". After a go-ahead: Step A, the user picks one face, then Steps B and C. Start sample 1 only once the reference sheet is approved.
 
 **How we work**
 - One interview question at a time.
@@ -98,6 +98,7 @@ From search summaries on 2026-12-31. Check the live pricing page before paying.
 | [Higgsfield](https://higgsfield.ai/blog/higgsfield-pricing-explained) Starter | About $19 a month, 270 credits | Commercial use included |
 | Higgsfield Plus | About $59 a month, 1,200 credits | Cheaper if billed yearly |
 | Higgsfield Free | $0 | No commercial use, so not for client work |
+| Nano Banana 3 (Google AI Studio) | About $0.034 per 1K image, $0.050 at 2K. Usual minimum top-up $5 | Recommended for her look, not yet approved. Estimated use: about $3. See `research/look.md` |
 
 **Estimate for three samples:** 20 seconds each, five attempts per finished second, is 300 seconds. At $0.126 a second that is about $38, plus images and voice.
 
