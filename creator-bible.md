@@ -1,8 +1,8 @@
 # Creator bible
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
-**Purpose:** build a faceless virtual creator and manage it as practice talent, to learn talent management.
+**Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
 **How we work**
 - One interview question at a time.
@@ -11,53 +11,72 @@ Last updated: 2026-12-30
 
 ## Decided
 
-- The creator is virtual, and is managed as if it were a real client.
-- It is faceless.
+- One AI influencer, not several.
+- The purpose is income. The talent-management career goal is parked.
+- Products of interest: clothes, hygiene products, devices.
 - Open-source tools are preferred where possible.
 
 ## Open
 
-Interview order. Each answer narrows the next one.
+| # | Question | Answer |
+|---|---|---|
+| 1 | Which income route first: brands pay per video, or commission on sales? | |
+| 2 | Monthly budget, weekly hours, and what computer? | |
+| 3 | Which product category first? | |
+| 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | |
+| 5 | How do they sound, and what would they never say? | |
+| 6 | What is the repeatable video format? | |
+| 7 | Which brands get pitched first? | |
 
-| # | Question | Why a manager needs it | Answer |
+"Faceless" came from the first plan. Modelling clothes needs a visible body, so this now reads as "you stay off camera". To confirm in question 4.
+
+## Income routes
+
+| Route | How it pays | Needs | Main risk |
 |---|---|---|---|
-| 1 | What kind of real talent do you want to represent one day? | The practice client should resemble the future roster | |
-| 2 | What is the creator known for? ("You have to see this person who ___") | Positioning | |
-| 3 | Who sends the post, and to whom? | Audience, which is what brands pay for | |
-| 4 | What does "faceless" mean here: voice only, hands or objects, a mascot, or a designed character? | Decides the tools, the cost and the disclosure rules | |
-| 5 | What does the creator want, and what gets in the way? | Story that lasts longer than one video | |
-| 6 | How do they sound? What would they never say? | Voice consistency | |
-| 7 | What repeatable format could run for 30 episodes? | Proof it isn't a one-off, and protection against looking mass-produced | |
-| 8 | Which platform comes first? | Focus | |
-| 9 | Which brands fit, and which get refused? | Brand-fit judgement | |
-| 10 | How openly is the creator presented as AI? | Trust, platform rules and the law | |
-| 11 | What are the weekly hours, the budget and the computer? | Realistic workload and tool choice | |
-| 12 | What would count as success after 90 days, for the creator and for you as manager? | Turns this into a portfolio case study | |
+| **Brands pay per video** (suggested first) | Rough guide: $50 to $150 per beginner video, from vendor blogs quoting advertised rates | Sample videos and pitching. No followers | Finding the first client |
+| TikTok Shop commission | A share of each sale | 1,000+ followers, 18+, US-based, identity check | Policy limits on AI content |
+| Pay-per-view campaigns | Per thousand views | Views, and campaign approval | Unpredictable |
 
-## Management practice
+## Product categories
 
-Skills that job postings and industry guides mention, and how this project can exercise them.
+| Category | Verdict | Why |
+|---|---|---|
+| Devices and accessories | **Start here** | Solid objects are easier to show accurately |
+| Clothes | Second | AI can invent the fit, fabric or colour, which misleads buyers |
+| Hygiene | **Not with AI on TikTok Shop** | See the October 2026 rule below. Elsewhere, still no invented results |
 
-| Skill | Practice |
-|---|---|
-| Positioning | This file, then a one-page media kit |
-| Brand fit | A target list, with written reasons for each yes and no |
-| Pitching and negotiation | Mock pitches and counter-offers |
-| Contracts | Mock terms: usage rights, exclusivity, deliverables, payment dates |
-| Commission | Model deals at 10%, 15% and 20% |
-| Scheduling | Content calendar and deadlines |
-| Reporting | Monthly client review |
+## First 30 days (draft)
 
-**What this can't teach:** a virtual client never pushes back, burns out or has a bad day. The relationship side of the job needs practice with a real creator.
+1. Design one influencer and a reference sheet.
+2. Make three sample videos for three real products, labelled as samples and as AI.
+3. Pitch 20 small brands, saying up front that the creator is AI.
+4. Review: replies, paid jobs, cost per video, hours per video. Continue, change or stop.
 
 ## Rules to respect
 
 Not legal advice. Check the current text before posting anything paid.
 
+- **No fake experiences.** The FTC allows virtual influencers, but bans fake or false testimonials. The influencer can show and describe a product. It can't say "I've used this for a month". [FTC Q&A](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers)
+- **TikTok Shop, beauty, personal care and health:** since October 19, 2026, short videos may not use AI to show product effects or product use, including AI people or hands. An AI label doesn't make it allowed. [Policy Pulse, November 2026](https://seller-us.tiktok.com/university/essay?knowledge_id=6747273381791534&lang=en), read through search summaries
+- **TikTok Shop, all categories:** AI content must be disclosed. [AI content rules](https://seller-us.tiktok.com/university/essay?knowledge_id=491489038501663&lang=en)
+- **TikTok Shop eligibility:** affiliates need 1,000 followers. [Creator Eligibility Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=6939143037667118&lang=en)
 - **YouTube:** realistic AI-generated content must be disclosed. YouTube says disclosure alone doesn't limit a video's audience or its eligibility to earn. [YouTube Help](https://support.google.com/youtube/answer/14328491?hl=en)
 - **New York:** ads that use an AI-generated "synthetic performer" must conspicuously disclose it. In effect since June 9, 2026. Penalties are $1,000 for a first violation and $5,000 after that. [Bill S8420A](https://www.nysenate.gov/legislation/bills/2025/S8420A)
-- **Unconfirmed:** TikTok and Instagram labelling rules, and FTC guidance on AI endorsers. Only vendor blogs found so far.
 - **Model licenses are separate from code licenses.** An open-source app can still download a model that restricts commercial use.
+
+## Inspiration
+
+Studied 2026-12-31: full transcripts and sampled frames for the videos, every slide for the photo posts. Income figures are the creators' own claims.
+
+| Post | What it teaches | Principle to borrow | Be careful |
+|---|---|---|---|
+| [ray_fu](https://www.tiktok.com/@ray_fu/video/7648815388544781598) | Four files: persona, voice, look, memory. Claims about $40 for a voice and $80 for face training | Write the character down before generating anything. Lock 6 to 8 physical details | The $10k/month is another influencer's claimed income. Get written consent to clone a voice actor |
+| [patwu4](https://www.tiktok.com/@patwu4/video/7708277361938124046) | Claude Code edits from a timestamped transcript, using Whisper and FFmpeg | One product section, many opening hooks. Best fit for open-source tools | It edits footage he films himself. It doesn't generate a person |
+| [ai_kass](https://www.tiktok.com/@ai_kass/photo/7628314992453930247) | One AI model photo + one product photo = a UGC-style shot. Uses Higgsfield, a paid tool | Closest match to this plan: same person, any product | Three of its four examples are skincare or beauty devices |
+| [cindiezhu](https://www.tiktok.com/@cindiezhu/video/7695316945779854613) | Five references, not one. Draft at low resolution, upscale only the winners. Prompt for flaws such as pores and focus shifts | Cheap drafts first, and natural imperfection | Promotes a paid tool, Arcads. Realism makes the AI label matter more |
+| [kevinqvd](https://www.tiktok.com/@kevinqvd/video/7696280197435264286) | Swap your character into other people's viral videos, then join pay-per-view campaigns | An odd, memorable character stands out | **Don't copy the method:** it reuses other people's videos. It also promotes the tool whose campaign it recommends |
+| [meetclaras](https://www.tiktok.com/@meetclaras/photo/7695488073550892321) | Why "Jean Phil" spread: still face, one unforgettable detail, real places, about 11 seconds, shared world | One detail people can't unsee, and short loops | An ad for a summary tool, whose author says they didn't watch the videos. It reports most copycat accounts earn almost nothing |
 
 ## Repositories reviewed
 
@@ -76,17 +95,10 @@ Read on 2026-12-30: README, license and file list only. Nothing was installed or
 
 | Repository | What it does | License | Costs or limits | Verdict |
 |---|---|---|---|---|
-| [claude-codes-influencers](https://github.com/kevinbadi/claude-codes-influencers) | Turns a character drawing and a script into a lip-synced vertical video | MIT | No graphics card requirement listed. Auto-rigging needs an Anthropic key; ElevenLabs is optional | **Best fit if the creator is a mascot** |
-| [CreatorOS-Studio](https://github.com/thePloggy/CreatorOS-Studio) | Trains a recurring realistic character, then makes photos and reels locally | Apache-2.0 | NVIDIA card with 8 GB+, or an experimental Mac branch its author hasn't tested on real hardware. Some models restrict commercial use | **Best fit if the creator is realistic** |
+| [claude-codes-influencers](https://github.com/kevinbadi/claude-codes-influencers) | Turns a character drawing and a script into a lip-synced vertical video | MIT | No graphics card requirement listed. Auto-rigging needs an Anthropic key; ElevenLabs is optional | **Only if the creator becomes a mascot** |
+| [CreatorOS-Studio](https://github.com/thePloggy/CreatorOS-Studio) | Trains a recurring realistic character, then makes photos and reels locally | Apache-2.0 | NVIDIA card with 8 GB+, or an experimental Mac branch its author hasn't tested on real hardware. Some models restrict commercial use | **Best open-source fit now**, if the computer can run it |
 | [aigc-character-sheet](https://github.com/taoxee/aigc-character-sheet) | Skill that designs a face, outfit and reference sheet | MIT | Small project. Built for Codex | **Maybe:** the approval steps are worth borrowing |
 | [AI-Influencer-Generator](https://github.com/SamurAIGPT/AI-Influencer-Generator) | One notebook: image, voice, talking video | MIT | Older tools (Stable Diffusion, gTTS, SadTalker) | **Skip:** learning demo only |
-
-## Inspiration
-
-None yet. For each link: what you like about it, and the principle to borrow.
-
-| Link | What you like | Principle to borrow |
-|---|---|---|
 
 ## Videos to study
 
@@ -105,3 +117,7 @@ Titles and channels confirmed with YouTube on 2026-12-30. Nobody has watched the
 - [Make a Consistent AI Influencer in 1 Minute (Free ComfyUI Character Sheet)](https://www.youtube.com/watch?v=XGAEyoa68NY), Bonnie AI Lab
 - [Stop Paying for AI Avatars! Build Your Own with LongCat Avatar](https://www.youtube.com/watch?v=VBa1ii-DH2c), SOTAI
 - [InfiniteTalk Deep Dive: A Step-by-Step ComfyUI Workflow for AI Talking Avatars](https://www.youtube.com/watch?v=FhM1jCmrN_k), Codebreakers
+
+## Parked
+
+Talent-management practice: media kit, mock pitches, contract terms, commission models. Pitching real brands covers part of this anyway.
