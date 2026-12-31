@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask whether the user can check spoken Spanish for mistakes. If not, plan for a fluent reviewer before anything is sent to a brand. Meanwhile, three research reports are in progress (see "Research team"). If a report is missing from `research/`, its research didn't finish and needs restarting. Then use the reports for questions 6 and 7 and to deepen her character. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
+**Next step:** ask whether to restart the three research agents (see "Research team"). They were stopped on 2026-12-31 before writing any report, and must not be restarted without the user's go-ahead. Their reports feed questions 6 and 7 and her deeper character. Then ask question 9. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
 
 **How we work**
 - One interview question at a time.
@@ -27,7 +27,7 @@ Last updated: 2026-12-31
 - **Her memorable detail: one beauty mark on her left cheek**, in the classic Marilyn Monroe spot. Borrow only the mark, not the likeness. Check its side, size and position in every shot, and never mirror the footage.
 - **Her personality: warm and playful.** The friend who shows you a good find: smiles easily, teases a little, gets to the point fast.
 - **Her voice: relaxed and slightly low.** Like a voice note to a friend: short sentences, small pauses, a smile you can hear.
-- **Languages: English and Spanish from the start.** Suggested, not confirmed: neutral Latin American Spanish, and one of the three samples made in both languages to stay within $50.
+- **Languages: English and Spanish, with English as the priority.** Finish and approve the English version before making the Spanish one. Suggested, not confirmed: neutral Latin American Spanish, and one of the three samples made in both languages to stay within $50.
 - **She never says:** that she has owned or used a product ("I've used this for weeks", "I love mine"); any result or feature the brand hasn't confirmed; "game changer" or "run, don't walk"; anything that denies or dodges being AI.
 - **References are for direction only.** Borrow traits such as lighting, styling and expression from many images. Never use one real person's face as the source or aim for a lookalike.
 
@@ -44,14 +44,14 @@ Last updated: 2026-12-31
 | 5 | How do they sound, and what would they never say? | Relaxed and slightly low. Never-say list above |
 | 6 | Which video formats, by product type? | On hold for research. The user expects formats to vary by product |
 | 7 | Which brands get pitched first? | On hold for research |
-| 8 | Which language first? | English and Spanish |
+| 8 | Which language first? | English is the priority, then Spanish |
 | 9 | Can the user check the Spanish? | |
 
 "Faceless" came from the first plan. Modelling clothes needs a visible body, so this now reads as "you stay off camera". To confirm in question 4.
 
 ## Research team
 
-Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact.
+Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact. **Status: all three were stopped before writing a report.**
 
 | Role | Question | Report |
 |---|---|---|
