@@ -16,13 +16,14 @@ Last updated: 2026-12-31
 - The purpose is income. The talent-management career goal is parked.
 - Products of interest: clothes, hygiene products, devices.
 - Open-source tools are preferred where possible.
+- **Computer: Mac** (model and memory not known yet). Plan: an online tool generates the influencer, and free tools on the Mac do the editing.
 
 ## Open
 
 | # | Question | Answer |
 |---|---|---|
 | 1 | Which income route first: brands pay per video, or commission on sales? | Brands pay per video |
-| 2a | What computer? Decides free local tools or paid online ones | |
+| 2a | What computer? Decides free local tools or paid online ones | Mac |
 | 2b | Monthly budget before the first paid job? | |
 | 2c | Weekly hours? | |
 | 3 | Which product category first? | |
@@ -40,6 +41,19 @@ Last updated: 2026-12-31
 | **Brands pay per video** (chosen) | Rough guide: $50 to $150 per beginner video, from vendor blogs quoting advertised rates | Sample videos and pitching. No followers | Finding the first client |
 | TikTok Shop commission | A share of each sale | 1,000+ followers, 18+, US-based, identity check | Policy limits on AI content |
 | Pay-per-view campaigns | Per thousand views | Views, and campaign approval | Unpredictable |
+
+## Costs to expect
+
+From search summaries on 2026-12-31. Check the live pricing page before paying.
+
+| Option | Price | Notes |
+|---|---|---|
+| Pay as you go (fal.ai, Kling 3.0 Standard) | About $0.84 to $1.26 per 10 seconds | No subscription |
+| [Higgsfield](https://higgsfield.ai/blog/higgsfield-pricing-explained) Starter | About $19 a month, 270 credits | Commercial use included |
+| Higgsfield Plus | About $59 a month, 1,200 credits | Cheaper if billed yearly |
+| Higgsfield Free | $0 | No commercial use, so not for client work |
+
+**Estimate for three samples:** 20 seconds each, five attempts per finished second, is 300 seconds. At $0.126 a second that is about $38, plus images and voice.
 
 ## Product categories
 
@@ -99,7 +113,7 @@ Read on 2026-12-30: README, license and file list only. Nothing was installed or
 | Repository | What it does | License | Costs or limits | Verdict |
 |---|---|---|---|---|
 | [claude-codes-influencers](https://github.com/kevinbadi/claude-codes-influencers) | Turns a character drawing and a script into a lip-synced vertical video | MIT | No graphics card requirement listed. Auto-rigging needs an Anthropic key; ElevenLabs is optional | **Only if the creator becomes a mascot** |
-| [CreatorOS-Studio](https://github.com/thePloggy/CreatorOS-Studio) | Trains a recurring realistic character, then makes photos and reels locally | Apache-2.0 | NVIDIA card with 8 GB+, or an experimental Mac branch its author hasn't tested on real hardware. Some models restrict commercial use | **Best open-source fit now**, if the computer can run it |
+| [CreatorOS-Studio](https://github.com/thePloggy/CreatorOS-Studio) | Trains a recurring realistic character, then makes photos and reels locally | Apache-2.0 | NVIDIA card with 8 GB+, or an experimental Mac branch its author hasn't tested on real hardware. Some models restrict commercial use | **Not the starting point:** the Mac version is experimental |
 | [aigc-character-sheet](https://github.com/taoxee/aigc-character-sheet) | Skill that designs a face, outfit and reference sheet | MIT | Small project. Built for Codex | **Maybe:** the approval steps are worth borrowing |
 | [AI-Influencer-Generator](https://github.com/SamurAIGPT/AI-Influencer-Generator) | One notebook: image, voice, talking video | MIT | Older tools (Stable Diffusion, gTTS, SadTalker) | **Skip:** learning demo only |
 
