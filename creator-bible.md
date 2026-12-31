@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask for her name. She needs a believable first and last name, like Miquela Sousa or Aitana López; nothing jokey or obviously AI. Offered: Alina Serra (suggested), Talia Moreno, Amaya Solano, Nadia Solís, Mireya Soler. One web search each found no known creator with the exact name; handles and trademarks are unchecked. Then, one at a time: question 6 (approve filming the real product and generating only her), question 10, and the character report's remaining questions. After that, start a fresh session to design her look.
+**Next step:** ask question 6: will the user film the real products on a phone while only Alina is generated? Suggested answer: yes, following the three samples in `research/formats.md`. Then, one at a time: question 10 and the character report's remaining questions. After that, start a fresh session to design her look.
 
 **How we work**
 - One interview question at a time.
@@ -22,6 +22,7 @@ Last updated: 2026-12-31
 - **Budget: up to $50 in total** before the first paid job. Each purchase still needs a go-ahead.
 - **Time: about 5 hours a week.**
 - **First product category: devices and accessories.** Clothes can come second.
+- **Her name: Alina Serra.** On 2026-12-31 a web search found no known creator with the exact name, but TikTok accounts @alinaserra and @alina.serra already exist. @heyalinaserra and @alinaserra.ai returned no TikTok or YouTube profile, so they may be free. Instagram and trademarks are unchecked. Register nothing without a go-ahead.
 - **The influencer is a woman.** User's brief: conventionally attractive, ethnically ambiguous, effortless, able to wear any style, and able to sell a phone just by holding it and smiling. Working age is 28 (assumed; the user hasn't objected).
 - **Her look: everyday polish.** Long dark waves, warm medium skin, light hazel eyes, white tee, jeans, small gold hoops. The big, open smile is suggested, not confirmed.
 - **Her memorable detail: one beauty mark on her left cheek**, in the classic Marilyn Monroe spot. Borrow only the mark, not the likeness. Check its side, size and position in every shot, and never mirror the footage.
@@ -43,7 +44,7 @@ Last updated: 2026-12-31
 | 2b | Most to spend in total before the first paid job? | Up to $50 |
 | 2c | Weekly hours? | About 5 |
 | 3 | Which product category first? | Devices and accessories |
-| 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
+| 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Alina Serra. Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
 | 5 | How do they sound, and what would they never say? | Relaxed and slightly low. Never-say list above |
 | 6 | Which video formats, by product type? | Research done, not decided. Suggested: film the real product and generate only her. Samples: quiet demo of a desk item first, then problem and demo for a phone stand, then old way vs new way for a charger |
 | 7 | Which brands get pitched first? | Research done, not decided. Suggested: Upwork jobs that ask for AI UGC first, then LoveHandle, CLCKR and Hashtag Móvil |
