@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** get the user's answer on the image tool, then make Alina's reference sheet. The tool comparison, character sheet and first prompts are drafted in `research/look.md`. Recommended, **not yet approved**: Nano Banana 3 through Google AI Studio, with a $5 prepaid top-up (check the live price, minimum and tax first). Also ask the user to confirm the traits marked "Suggested". After a go-ahead: Step A, the user picks one face, then Steps B and C. Start sample 1 only once the reference sheet is approved.
+**Next step:** the user sets up Google AI Studio and pays the $5 top-up themselves, then runs Step A in `research/look.md` (about 8 images) and picks one face. Picking a face settles the "Suggested" facial traits. Then Steps B and C. Record the real cost after the first images. Start sample 1 only once the reference sheet is approved.
 
 **How we work**
 - One interview question at a time.
@@ -42,6 +42,7 @@ Last updated: 2026-12-31
   - Make one sample first and record its real cost before making the other two.
   - Not for TikTok Shop listings, whose rules say AI must not fabricate the product display (read through a search summary).
 - **She never says:** that she has owned or used a product ("I've used this for weeks", "I love mine"); any result or feature the brand hasn't confirmed; "game changer" or "run, don't walk"; anything that denies or dodges being AI.
+- **Image tool: Nano Banana 3 in Google AI Studio.** Approved spending: one $5 prepaid top-up plus any tax. Anything more needs a new go-ahead. Never store the API key or payment details here.
 - **References are for direction only.** Borrow traits such as lighting, styling and expression from many images. Never use one real person's face as the source or aim for a lookalike.
 
 ## Open
@@ -98,7 +99,7 @@ From search summaries on 2026-12-31. Check the live pricing page before paying.
 | [Higgsfield](https://higgsfield.ai/blog/higgsfield-pricing-explained) Starter | About $19 a month, 270 credits | Commercial use included |
 | Higgsfield Plus | About $59 a month, 1,200 credits | Cheaper if billed yearly |
 | Higgsfield Free | $0 | No commercial use, so not for client work |
-| Nano Banana 3 (Google AI Studio) | About $0.034 per 1K image, $0.050 at 2K. Usual minimum top-up $5 | Recommended for her look, not yet approved. Estimated use: about $3. See `research/look.md` |
+| Nano Banana 3 (Google AI Studio) | About $0.034 per 1K image, $0.050 at 2K. Usual minimum top-up $5 | **Approved for her look** on 2026-12-31: one $5 top-up plus any tax. Not paid yet. Estimated use: about $3. See `research/look.md` |
 
 **Estimate for three samples:** 20 seconds each, five attempts per finished second, is 300 seconds. At $0.126 a second that is about $38, plus images and voice.
 

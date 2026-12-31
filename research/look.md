@@ -1,10 +1,10 @@
 # Alina's look
 
-**Status: draft for the user's review** (2026-12-31). No image has been generated, and nothing has been bought or signed up for. `creator-bible.md` has the final decisions.
+**Status: draft for the user's review** (2026-12-31). The user approved the tool and one $5 top-up; the traits marked "Suggested" are still open. No image has been generated and nothing has been paid yet. `creator-bible.md` has the final decisions.
 
 ## 1. Image tool
 
-**Recommendation: Nano Banana 3, used in the browser through Google AI Studio.** The smallest usual top-up is $5, and it should cover the whole look.
+**Approved: Nano Banana 3, used in the browser through Google AI Studio.** The smallest usual top-up is $5, and it should cover the whole look.
 
 **How this was checked:** the network settings of this session blocked every official page tried (Google, fal, Black Forest Labs, Higgsfield). So **every fact below was read only through search summaries**. "Official" means the summary came from the company's own site; "third party" means it didn't. Check the live page before paying.
 
@@ -65,7 +65,7 @@
 
 ## 3. First image prompts
 
-Prompts include the suggested traits. Change them if the user rejects any. Don't generate anything before the go-ahead.
+Prompts include the suggested traits. Change them if the user rejects any. Step A is approved, within the $5.
 
 ### Step A: find the face (text only, 1K, 4:5, about 8 tries)
 
