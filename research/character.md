@@ -1,5 +1,7 @@
 # Character development
 
+> **Background only.** The user later rejected the dot, the AI jokes and all the names below. `creator-bible.md` has the final decisions.
+
 **Status: Finished, for review** (2026-12-31). Everything under "Directions", "Names" and "Recommendation" is a proposal; nothing here is decided. Sources were read as search summaries, not full pages (see "Not verified").
 
 ## What the research suggests

@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask the user to approve Alina's three habits as a set: (1) the dot appears in every video unless a brand objects; (2) she jokes about being AI in about one video in three, with the AI label in all of them; (3) for an ordinary product she gives one real strength and one minor limit, agreed with the brand, and declines products with nothing honest to praise. Suggested answer: yes. Then start a fresh session to design her look: explain image tools and prices, and get a go-ahead before spending.
+**Next step:** design Alina's look (interview finished 2026-12-31). First compare two or three image tools that can keep one face consistent: current price, commercial-use terms, and fit with a Mac and the $50 total. Recommend one and ask for a go-ahead before any sign-up, install, spending or image generation. Meanwhile, draft her written character sheet and the first image prompts from "Decided". Then make one reference sheet, get the user's approval, and only then start sample 1.
 
 **How we work**
 - One interview question at a time.
@@ -25,10 +25,12 @@ Last updated: 2026-12-31
 - **Her name: Alina Serra.** On 2026-12-31 a web search found no known creator with the exact name, but TikTok accounts @alinaserra and @alina.serra already exist. @heyalinaserra and @alinaserra.ai returned no TikTok or YouTube profile, so they may be free. Instagram and trademarks are unchecked. Register nothing without a go-ahead.
 - **The influencer is a woman.** User's brief: conventionally attractive, ethnically ambiguous, effortless, able to wear any style, and able to sell a phone just by holding it and smiling. Working age is 28 (assumed; the user hasn't objected).
 - **Her look: everyday polish.** Long dark waves, warm medium skin, light hazel eyes, white tee, jeans, small gold hoops. The big, open smile is suggested, not confirmed.
-- **Her memorable detail: one beauty mark on her left cheek**, in the classic Marilyn Monroe spot. Borrow only the mark, not the likeness. Check its side, size and position in every shot, and never mirror the footage.
+- **She has a small beauty mark on her left cheek.** It is simply part of her face, like her eyes or hair. Keep it consistent between shots, but never make it a theme, a gimmick or a talking point.
 - **Her personality: warm and playful.** The friend who shows you a good find: smiles easily, teases a little, gets to the point fast.
 - **Her style: realistic and consistent,** in the spirit of Aitana López, without copying her likeness.
-- **Her signature: she spots the one tiny detail everyone missed** and marks it with a small dot that echoes her beauty mark. The dot is added in editing. "The Dot" in `research/character.md` is only that idea's working title, **never her name**.
+- **The product is always the main focus.** She points out one small, useful detail of the product that people might miss. No dot graphic: the user rejected making the beauty mark her signature.
+- **No jokes about being AI.** The AI label still appears in every video, plainly.
+- **She's honest about ordinary products:** one real strength and one small limit, agreed with the brand first. Decline products with nothing honest to praise.
 - **A natural name doesn't change the labels.** Every video and pitch still says she is AI.
 - **Her voice: relaxed and slightly low.** Like a voice note to a friend: short sentences, small pauses, a smile you can hear.
 - **Languages: English and Spanish, with English as the priority.** Finish and approve the English version before making the Spanish one. Suggested, not confirmed: neutral Latin American Spanish, and one of the three samples made in both languages to stay within $50.
