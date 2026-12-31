@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask question 6, the repeatable video format. Suggested answer: "Okay, look at this", about 20 seconds: hook with product in hand, one problem, one clear demo, a smile and sign-off. Alternative: "Three things", three quick facts about one product. Then 7. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
+**Next step:** ask which language she speaks first. Suggested answer: English first, Spanish later as a paid add-on. Meanwhile, three research reports are in progress (see "Research team"). If a report is missing from `research/`, its research didn't finish and needs restarting. Then use the reports for questions 6 and 7 and to deepen her character. She still needs a name. The user dropped the extra inspiration videos, so don't ask for them.
 
 **How we work**
 - One interview question at a time.
@@ -41,10 +41,23 @@ Last updated: 2026-12-31
 | 3 | Which product category first? | Devices and accessories |
 | 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
 | 5 | How do they sound, and what would they never say? | Relaxed and slightly low. Never-say list above |
-| 6 | What is the repeatable video format? | |
-| 7 | Which brands get pitched first? | |
+| 6 | Which video formats, by product type? | On hold for research. The user expects formats to vary by product |
+| 7 | Which brands get pitched first? | On hold for research |
+| 8 | Which language first? | |
 
 "Faceless" came from the first plan. Modelling clothes needs a visible body, so this now reads as "you stay off camera". To confirm in question 4.
+
+## Research team
+
+Set up on 2026-12-31 at the user's request. The lead runs the interview, checks findings and is the only one who edits this file or commits. Subagents research only: no spending, sign-ups or contact.
+
+| Role | Question | Report |
+|---|---|---|
+| Format researcher | Which formats work for successful UGC creators, by product type, and which can AI make honestly? | `research/formats.md` |
+| Opportunity researcher | Which paid work and products are open to an openly AI creator once her look is ready? | `research/opportunities.md` |
+| Character developer | What makes her a specific, unique person without a fake human past? | `research/character.md` |
+
+Possible later roles, only when needed: visual producer, script writer, and a checker for accuracy and disclosure.
 
 ## Income routes
 
