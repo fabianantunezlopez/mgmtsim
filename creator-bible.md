@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** ask question 10, whether the user will put their own name, photo and ID on an Upwork account, with Alina only in the portfolio. Suggested answer: yes. If no, start with direct pitches. Then the character report's remaining questions, one at a time. After that, start a fresh session to design her look.
+**Next step:** ask the user to approve Alina's three habits as a set: (1) the dot appears in every video unless a brand objects; (2) she jokes about being AI in about one video in three, with the AI label in all of them; (3) for an ordinary product she gives one real strength and one minor limit, agreed with the brand, and declines products with nothing honest to praise. Suggested answer: yes. Then start a fresh session to design her look: explain image tools and prices, and get a go-ahead before spending.
 
 **How we work**
 - One interview question at a time.
@@ -32,6 +32,7 @@ Last updated: 2026-12-31
 - **A natural name doesn't change the labels.** Every video and pitch still says she is AI.
 - **Her voice: relaxed and slightly low.** Like a voice note to a friend: short sentences, small pauses, a smile you can hear.
 - **Languages: English and Spanish, with English as the priority.** Finish and approve the English version before making the Spanish one. Suggested, not confirmed: neutral Latin American Spanish, and one of the three samples made in both languages to stay within $50.
+- **First route to paid work: Upwork,** under the user's own verified identity. Alina appears only in the portfolio, labelled as AI. Read the current terms before signing up, and never store the user's personal details here.
 - **Production: everything is generated, product included.** The user chose this over filming real products. To keep it honest and affordable:
   - Start each product shot from real photos of that product, used with permission.
   - Compare every shot with the photos: shape, colour, ports, buttons, logo. Reject any mismatch.
@@ -53,10 +54,10 @@ Last updated: 2026-12-31
 | 4 | Who is the influencer: age (adult), look, personality, one memorable detail? | Alina Serra. Woman, 28 (assumed), everyday polish, beauty mark, warm and playful. Details above |
 | 5 | How do they sound, and what would they never say? | Relaxed and slightly low. Never-say list above |
 | 6 | Which video formats, by product type? | **Generate everything, product included.** Formats vary by product. Suggested sample order: quiet desk-item demo, phone stand, charger |
-| 7 | Which brands get pitched first? | Research done, not decided. Suggested: Upwork jobs that ask for AI UGC first, then LoveHandle, CLCKR and Hashtag Móvil |
+| 7 | Which brands get pitched first? | Upwork jobs that ask for AI UGC first. Backup, not yet approved: LoveHandle, CLCKR and Hashtag Móvil |
 | 8 | Which language first? | English is the priority, then Spanish |
 | 9 | Can the user check the Spanish? | Yes, the user reviews all Spanish |
-| 10 | Is the user willing to use their own name, photo and ID on a freelance account? The influencer would appear only in the portfolio | |
+| 10 | Is the user willing to use their own name, photo and ID on a freelance account? The influencer would appear only in the portfolio | Yes |
 
 "Faceless" came from the first plan. Modelling clothes needs a visible body, so this now reads as "you stay off camera". To confirm in question 4.
 
