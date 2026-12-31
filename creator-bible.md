@@ -4,7 +4,7 @@ Last updated: 2026-12-31
 
 **Goal:** make side-hustle income with one AI influencer who stars in UGC-style product videos. Start small.
 
-**Next step:** continue question 4, who the influencer is, as a deeper interview, one question at a time. First study Pinterest references for the brief below, and ask for the inspiration video links the user mentioned (none have arrived yet). Then 5, and on down the table.
+**Next step:** in question 4, ask which look the user prefers (see "Look references"). Suggested answer: look 1 with a big, open smile. Then ask age, memorable detail and personality, one at a time. Also ask for the inspiration video links the user mentioned (none have arrived yet). Then 5, and on down the table.
 
 **How we work**
 - One interview question at a time.
@@ -101,6 +101,23 @@ Studied 2026-12-31: full transcripts and sampled frames for the videos, every sl
 | [cindiezhu](https://www.tiktok.com/@cindiezhu/video/7695316945779854613) | Five references, not one. Draft at low resolution, upscale only the winners. Prompt for flaws such as pores and focus shifts | Cheap drafts first, and natural imperfection | Promotes a paid tool, Arcads. Realism makes the AI label matter more |
 | [kevinqvd](https://www.tiktok.com/@kevinqvd/video/7696280197435264286) | Swap your character into other people's viral videos, then join pay-per-view campaigns | An odd, memorable character stands out | **Don't copy the method:** it reuses other people's videos. It also promotes the tool whose campaign it recommends |
 | [meetclaras](https://www.tiktok.com/@meetclaras/photo/7695488073550892321) | Why "Jean Phil" spread: still face, one unforgettable detail, real places, about 11 seconds, shared world | One detail people can't unsee, and short loops | An ad for a summary tool, whose author says they didn't watch the videos. It reports most copycat accounts earn almost nothing |
+
+## Look references
+
+Viewed on Pinterest on 2026-12-31: the first screen of four pages. Pinterest search needs a login, so only public boards and idea pages were seen. Direction only; no faces to copy.
+
+| Page | Useful for |
+|---|---|
+| [Natural Beauty](https://www.pinterest.com/jimenezvero42/natural-beauty/) | Bare-looking skin, soft light, plain dark tops, a wide range of hair. Mostly serious faces |
+| [Casual fashion selfie style](https://www.pinterest.com/ideas/casual-fashion-selfie-style/924567955898/) | Everyday styling: white tee, loose jeans, small gold jewellery, phone in hand |
+| [Someone taking a selfie](https://www.pinterest.com/ideas/someone-taking-a-selfie/938846288566/) | Big, open smiles while holding a phone |
+| [Ethnically Ambiguous](https://www.pinterest.com/suecarony/ethnically-ambiguous/) | Not useful: mostly traditional dress, costume and film stills |
+
+Three invented looks to choose from, all with warm medium skin and dark brown eyes:
+
+1. **Everyday polish:** long dark waves, white tee, jeans, small gold hoops.
+2. **Big curls:** full dark curls, colourful knitwear, playful.
+3. **Clean and sharp:** chin-length dark bob, strong brows, plain black top.
 
 ## Repositories reviewed
 
